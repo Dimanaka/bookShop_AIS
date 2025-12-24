@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Каталог книг</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <div class="container">
+    <header>
+      <h1>Інтернет-магазин книг</h1>
+      <button onclick="showCart()">Переглянути кошик (<span id="cart-count">0</span>)</button>
+    </header>
+
+    <main>
+      <div id="cart" style="display: none;">
+        <h2>Кошик</h2>
+        <ul id="cart-items"></ul>
+        <button onclick="checkout()">Оформити замовлення</button>
+      </div>
+      <div class="input-container">
+        <div id="user-auth" style="display: none;">
+          <h2>Авторизація</h2>
+          <label for="email">Email:</label>
+          <input type="email" id="email" required>
+          <label for="password">Пароль:</label>
+          <input type="password" id="password" required>
+          <button onclick="loginUser()">Увійти</button>
+          <button onclick="showRegisterForm()">Зареєструватися</button>
+        </div>
+
+        <div id="user-register" style="display: none;">
+          <h2>Реєстрація</h2>
+          <label for="firstName">Ім'я:</label>
+          <input type="text" id="firstName" required>
+          <label for="lastName">Прізвище:</label>
+          <input type="text" id="lastName" required>
+          <label for="regEmail">Email:</label>
+          <input type="email" id="regEmail" required>
+          <label for="regPassword">Пароль:</label>
+          <input type="password" id="regPassword" required>
+          <label for="shippingAddress">Адреса доставки:</label>
+          <input type="text" id="shippingAddress" required>
+          <label for="phone">Телефон:</label>
+          <input type="text" id="phone" required>
+          <button onclick="registerUser()">Зареєструватися</button>
+        </div>
+      </div>
+      <div id="user-info" style="display: none;">
+        <h2>Інформація про користувача</h2>
+        <p id="user-details"></p>
+        <button onclick="confirmOrder()">Підтвердити замовлення</button>
+      </div>
+
+
+      <div id="catalog">
+        <h2>Каталог книг</h2>
+        <ul id="books"></ul>
+      </div>
+    </main>
+  </div>
+</body>
+<script src="script.js"></script>
+
+</html>
